@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/inter.woff2") format("woff2-variations");
+}
+
+@theme {
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-navy: #043873;
+  --color-navy-dark: #032c5c;
+  --color-brand: #4f9cf9;
+  --color-brand-dark: #3d8bf0;
+  --color-sun: #ffe492;
+  --color-ink: #212529;
+  --color-body: #4f4f4f;
+  --color-mist: #eef4fb;
+  --color-sky-soft: #dbeafe;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Yellow highlighter underline used under a key word in the Figma headings */
+.hl {
+  background-image: linear-gradient(var(--color-sun), var(--color-sun));
+  background-size: 100% 0.18em;
+  background-position: 0 94%;
+  background-repeat: no-repeat;
+  padding-bottom: 0.06em;
+}
